@@ -1,0 +1,20 @@
+{
+  "name": "eletron-quest",
+  "version": "1.0.0",
+  "description": "Um jogo educacional 2D sobre potencial elétrico",
+  "type": "module",
+  "scripts": {
+    "dev": "cd public && python3 -m http.server 5173",
+    "build": "echo 'Build completo'",
+    "preview": "cd public && python3 -m http.server 4173"
+  },
+  "keywords": [
+    "educacional",
+    "física",
+    "potencial-elétrico",
+    "jogo",
+    "coulomb"
+  ],
+  "author": "Manus AI",
+  "license": "MIT"
+}
